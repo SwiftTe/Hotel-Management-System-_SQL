@@ -637,3 +637,9 @@ In SSMS, capture at least:
 - A stored procedure demo (sp_CreateBooking success + failure)
 - Final verification prints success
 
+## Project Documentation
+
+- [View Project Report (PDF)](HotelManagementSystem_ProjectReport.pdf)
+- [Download Project Report (Word)](HotelManagementSystem_ProjectReport.docx)
+- [View ER Diagram](er_diagram.png)
+- [View SQL Queries](SQLQuery1.sql)
